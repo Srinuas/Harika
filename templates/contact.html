@@ -1,0 +1,66 @@
+{% load static %}
+<link rel="stylesheet" type="text/css" href="{% static 'css/style.css' %}">
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center; /* centers horizontally */
+            align-items: center;     /* centers vertically */
+            height: 100vh;           /* full screen height */
+        }
+
+        .contact-container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+            max-width: 500px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        p {
+            color: #555;
+            margin: 10px 0;
+        }
+
+        .info {
+            margin-top: 20px;
+            text-align: left;
+        }
+
+        .info p {
+            margin: 8px 0;
+        }
+
+        .highlight {
+            font-weight: bold;
+            color: #007bff;
+        }
+    </style>
+</head>
+<body>
+    <div class="contact-container">
+        <h1>Contact Us</h1>
+        <p>We’d love to hear from you! Reach out to us anytime.</p>
+
+        <div class="info">
+            <p><span class="highlight">📧 Email:</span> support@example.com</p>
+            <p><span class="highlight">📞 Phone:</span> +91 98765 43210</p>
+            <p><span class="highlight">📍 Address:</span> ShopSmart HQ, Ameerpet, Hyderabad, India</p>
+            <p><span class="highlight">🕒 Working Hours:</span> Mon–Sat, 9:00 AM – 7:00 PM</p>
+        </div>
+    </div>
+</body>
+</html>
